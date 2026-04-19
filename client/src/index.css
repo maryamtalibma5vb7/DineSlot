@@ -1,0 +1,96 @@
+:root {
+  --primary-color: #d94e1e;
+  /* Burnt Orange from design */
+  --secondary-color: #2c3e50;
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --bs-warning: #d94e1e;
+  /* Override bootstrap yellow with our orange */
+}
+
+.font-serif {
+  font-family: var(--font-serif) !important;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #fcfbf9;
+  /* Warm off-white */
+  font-family: var(--font-body);
+  color: #333;
+}
+
+#root {
+  width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.display-1,
+.display-2,
+.display-3 {
+  font-family: var(--font-heading);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: #c14013;
+  border-color: #c14013;
+}
+
+/* Custom Card Styling */
+.restaurant-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.badge-custom {
+  background-color: #f3f3f3;
+  color: #555;
+  font-weight: 500;
+  padding: 6px 12px;
+}
+
+/* Restaurant List Item Image */
+.restaurant-img-container {
+  width: 100%;
+  height: 250px;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .restaurant-img-container {
+    width: 300px;
+    height: auto;
+    min-height: 100%;
+    max-height: 250px;
+    /* ENFORCED LIMIT */
+  }
+
+  .restaurant-img-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100% !important;
+    width: 100% !important;
+    object-fit: cover;
+  }
+}
